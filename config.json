@@ -1,0 +1,17 @@
+{
+  "openai": {
+    "api_key": "",
+    "model": "gpt-4o-mini",
+    "embedding_model": "text-embedding-3-small"
+  },
+  "thresholds": {
+    "faq_similarity": 0.85,
+    "verification_confidence": 0.7,
+    "top_k_docs": 3
+  },
+  "paths": {
+    "faqs": "data/faqs.json",
+    "documents": "data/documents",
+    "logs": "logs/agent_logs.txt"
+  }
+}

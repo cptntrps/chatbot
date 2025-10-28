@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+
+# Logs
+logs/*.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (sensitive documents)
+data/documents/*.pdf
+data/documents/*.docx
+
+# Keep folder structure
+!data/documents/.gitkeep
+!logs/.gitkeep

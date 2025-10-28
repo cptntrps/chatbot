@@ -1,0 +1,57 @@
+[
+  {
+    "function": "HR",
+    "question": "How do I apply for leave?",
+    "answer": "Submit a request in Workday under 'Time Off'. Go to Actions > Time Off > Request Time Off."
+  },
+  {
+    "function": "HR",
+    "question": "What is the parental leave policy?",
+    "answer": "Full-time employees are eligible for 12 weeks of paid parental leave after birth or adoption."
+  },
+  {
+    "function": "HR",
+    "question": "How do I update my benefits?",
+    "answer": "Benefits can be updated during open enrollment or within 30 days of a qualifying life event in the Benefits portal."
+  },
+  {
+    "function": "Finance",
+    "question": "When is payroll processed?",
+    "answer": "Payroll closes on the 25th of each month and is deposited on the last business day."
+  },
+  {
+    "function": "Finance",
+    "question": "How do I submit expense reports?",
+    "answer": "Use Concur to submit expense reports. Attach receipts for expenses over $25. Reports are due within 30 days."
+  },
+  {
+    "function": "Finance",
+    "question": "What is the travel policy?",
+    "answer": "Book travel through the approved travel agency. Economy class for flights under 5 hours, business class approved for longer flights."
+  },
+  {
+    "function": "IT",
+    "question": "How do I reset my password?",
+    "answer": "Go to password.company.com or contact IT helpdesk at ext. 4357. You'll need your employee ID."
+  },
+  {
+    "function": "IT",
+    "question": "How do I request new software?",
+    "answer": "Submit a ticket through the IT portal. Include business justification and manager approval."
+  },
+  {
+    "function": "IT",
+    "question": "What is the VPN setup?",
+    "answer": "Download Cisco AnyConnect from the IT portal, install, and connect to vpn.company.com using your SSO credentials."
+  },
+  {
+    "function": "Legal",
+    "question": "How do I request a contract review?",
+    "answer": "Email legal@company.com with the contract attached. Include deal value and expected signature date."
+  },
+  {
+    "function": "Legal",
+    "question": "What is the NDA policy?",
+    "answer": "All external NDAs must be reviewed by Legal. Standard templates are available in the Legal SharePoint."
+  }
+]
