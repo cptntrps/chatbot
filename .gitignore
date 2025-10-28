@@ -11,6 +11,9 @@ __pycache__/
 logs/*.txt
 *.log
 
+# Cache
+.cache/
+
 # IDE
 .vscode/
 .idea/
