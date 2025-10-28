@@ -6,6 +6,8 @@ import numpy as np
 from PyPDF2 import PdfReader
 from openai import OpenAI
 import faiss
+from html.parser import HTMLParser
+import re
 
 
 class DocumentRetrievalAgent:
@@ -46,6 +48,22 @@ class DocumentRetrievalAgent:
             self._log(f"Error reading PDF {pdf_path}: {str(e)}")
             return ""
     
+    def _extract_text_from_html(self, html_path: str) -> str:
+        try:
+            with open(html_path, 'r', encoding='utf-8') as f:
+                html_content = f.read()
+            
+            text = re.sub(r'<script[^>]*>.*?</script>', '', html_content, flags=re.DOTALL | re.IGNORECASE)
+            text = re.sub(r'<style[^>]*>.*?</style>', '', text, flags=re.DOTALL | re.IGNORECASE)
+            text = re.sub(r'<[^>]+>', ' ', text)
+            text = re.sub(r'\s+', ' ', text)
+            text = text.strip()
+            
+            return text
+        except Exception as e:
+            self._log(f"Error reading HTML {html_path}: {str(e)}")
+            return ""
+    
     def _chunk_text(self, text: str, chunk_size: int = 500, overlap: int = 50) -> List[str]:
         words = text.split()
         chunks = []
@@ -71,6 +89,17 @@ class DocumentRetrievalAgent:
             if filename.endswith(".pdf"):
                 self._log(f"Processing PDF: {filename}")
                 text = self._extract_text_from_pdf(file_path)
+                chunks = self._chunk_text(text)
+                
+                for chunk in chunks:
+                    all_text_chunks.append({
+                        "text": chunk,
+                        "source": filename
+                    })
+            
+            elif filename.endswith((".html", ".xhtml", ".htm")):
+                self._log(f"Processing HTML/XHTML: {filename}")
+                text = self._extract_text_from_html(file_path)
                 chunks = self._chunk_text(text)
                 
                 for chunk in chunks:

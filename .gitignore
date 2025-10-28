@@ -24,6 +24,9 @@ Thumbs.db
 # Data (sensitive documents)
 data/documents/*.pdf
 data/documents/*.docx
+data/documents/*.html
+data/documents/*.xhtml
+data/documents/*.htm
 
 # Keep folder structure
 !data/documents/.gitkeep
