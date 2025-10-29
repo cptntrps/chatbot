@@ -9,9 +9,19 @@
     "verification_confidence": 0.7,
     "top_k_docs": 3
   },
+  "faq_generation": {
+    "min_query_frequency": 3,
+    "analysis_window_days": 30,
+    "max_candidates_per_run": 20,
+    "min_confidence_threshold": 0.75,
+    "duplicate_similarity_threshold": 0.90,
+    "auto_reject_below_score": 0.60
+  },
   "paths": {
     "faqs": "data/faqs.json",
     "documents": "data/documents",
-    "logs": "logs/agent_logs.txt"
+    "logs": "logs/agent_logs.txt",
+    "pending_faqs": "data/pending_faqs.json",
+    "generation_logs": "logs/faq_generation.txt"
   }
 }

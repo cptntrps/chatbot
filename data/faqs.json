@@ -53,5 +53,30 @@
     "function": "Legal",
     "question": "What is the NDA policy?",
     "answer": "All external NDAs must be reviewed by Legal. Standard templates are available in the Legal SharePoint."
+  },
+  {
+    "function": "General",
+    "question": "What is the organizational structure of Wolters Kluwer?",
+    "answer": "Wolters Kluwer is organized around five customer-facing divisions: Health, Tax & Accounting, Financial & Corporate Compliance, Legal & Regulatory, and Corporate Performance & ESG, supported by centralized product development and business services."
+  },
+  {
+    "function": "General",
+    "question": "How can I find out more about the company's strategy and business model?",
+    "answer": "You can read about Wolters Kluwer's strategy and business model in detail on page 6 of the annual report, which outlines the company's approach to creating sustainable long-term value."
+  },
+  {
+    "function": "General",
+    "question": "Where can I access information about the Executive Board and Corporate Office?",
+    "answer": "Information about the Executive Board and Corporate Office can be found on page 62 of the annual report, which includes details about the leadership and governance structure."
+  },
+  {
+    "function": "General",
+    "question": "What are the key divisions of Wolters Kluwer and their focus areas?",
+    "answer": "The key divisions include Health, which focuses on clinical technology; Tax & Accounting, which provides solutions for tax professionals; Financial & Corporate Compliance, offering compliance solutions; Legal & Regulatory, which delivers legal information; and Corporate Performance & ESG, focusing on corporate performance and sustainability."
+  },
+  {
+    "function": "General",
+    "question": "When was the Corporate Performance & ESG division formed?",
+    "answer": "The Corporate Performance & ESG division was formed in March 2023, bringing together global enterprise solutions under one management team to enhance innovation and customer service."
   }
 ]
